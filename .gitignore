@@ -1,0 +1,9 @@
+data/
+outputs/
+*.pt
+*.pth
+*.npy
+*.npz
+*.zip
+*.tar
+.ipynb_checkpoints/
