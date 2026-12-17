@@ -46,4 +46,4 @@ Mở `radar_har_mobilenetv2_transformer.ipynb` trên Google Colab, chọn GPU T4
 - Gu et al., "IR-ST: A Lightweight Transformer Network for Human Fall Detection Based on FMCW Radar", *IEEE Sensors Journal*, 2023.
 - M. Sandler et al., "MobileNetV2: Inverted Residuals and Linear Bottlenecks", CVPR 2018.
 
-Đồ án môn học, nhóm 3 người, Đại học Bách khoa Hà Nội.
+Đồ án môn học, Đại học Bách khoa Hà Nội.
